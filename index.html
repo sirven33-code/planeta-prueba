@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090710"><title>Jardín Eterno — Exploración</title>
+<link rel="stylesheet" href="jardin.css">
+</head>
+<body>
+<canvas id="world" aria-label="Mundo 3D Jardín Eterno"></canvas>
+<div id="grain"></div>
+<section id="welcome" class="screen">
+  <div class="eyebrow">UN MUNDO PARA DESCUBRIR</div>
+  <h1>Jardín <i>Eterno</i></h1>
+  <p>Donde florece el infinito.</p>
+  <button id="start">Comenzar exploración <span>↗</span></button>
+  <small>Experiencia 3D · Primera persona</small>
+</section>
+<div id="hud" hidden>
+  <div class="brand">JARDÍN ETERNO <span>· EXPLORACIÓN</span></div>
+  <div class="crosshair"><i></i></div>
+  <div class="hint" id="hint">W A S D · MOVER &nbsp; | &nbsp; RATÓN · MIRAR &nbsp; | &nbsp; ESPACIO · SALTAR</div>
+  <div class="time"><span id="phase">ATARDECER</span><b id="clock">17:15</b></div>
+  <button id="sound" aria-label="Activar sonido ambiental">♫</button>
+</div>
+<div id="pause" class="overlay" hidden><div><span class="eyebrow">JARDÍN ETERNO</span><h2>Exploración pausada</h2><p>Haz clic para volver al planeta.</p><button id="resume">Continuar</button></div></div>
+<div id="loading" class="loading"><div class="loader-mark">✳</div><div class="load-track"><i></i></div><p>Preparando el jardín…</p></div>
+<script src="libs/three.min.js"></script><script src="jardin-texturas.js"></script><script src="jardin-flora.js"></script><script src="jardin-post.js"></script><script src="jardin.js"></script>
+</body></html>
